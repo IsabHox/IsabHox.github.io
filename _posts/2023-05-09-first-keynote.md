@@ -2,8 +2,6 @@
 layout: post
 title: CORTICO days 2023
 subtitle: Or the first time I gave a keynote lecture :)
-gh-repo: daattali/beautiful-jekyll
-gh-badge: [star, fork, follow]
 tags: [PhD, conference, talk, keynote]
 comments: true
 ---

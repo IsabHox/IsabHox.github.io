@@ -14,11 +14,12 @@ author: Isabelle Hoxha
 # --- List of links in the navigation bar --- #
 
 navbar-links:
-  About Me: "aboutme"
-  Resources:
-    - Beautiful Jekyll: "https://beautifuljekyll.com"
-    - Learn markdown: "https://www.markdowntutorial.com/"
-  Home: "https://isabhox.github.io"
+  Blog: "blog"
+  CV: "cv"
+  Publications: "publications"
+  Team: "team"
+  Research vision: "vision"
+  About me: "aboutme"
 
 # --- Logo --- #
 
@@ -71,6 +72,9 @@ social-network-links:
 # The URL for the feed will be https://<your_website>/feed.xml
 #rss-description: This website is a virtual proof that I'm awesome
 
+# Fichier PDF du CV affiché sur la page CV (remplacé automatiquement plus tard par le pont Overleaf)
+cv-pdf: "/assets/ModernCV___Milan-2.pdf"
+
 # --- General options --- #
 
 # Select which social network share links to show in posts
@@ -103,17 +107,17 @@ post_search: true
 
 # Personalize the colours in your website. Colour values can be any valid CSS colour
 
-navbar-col: "#EAEAEA"
-navbar-text-col: "#404040"
-navbar-border-col: "#DDDDDD"
+navbar-col: "#FFF4F7"
+navbar-text-col: "#2A1F24"
+navbar-border-col: "#FFF4F7"
 page-col: "#FFFFFF"
-text-col: "#404040"
-link-col: "#008AFF"
-hover-col: "#0085A1"
-footer-col: "#EAEAEA"
-footer-text-col: "#777777"
-footer-link-col: "#404040"
-footer-hover-col: "#0085A1"
+text-col: "#2A1F24"
+link-col: "#B8325E"
+hover-col: "#E24E7A"
+footer-col: "#FFF4F7"
+footer-text-col: "#6B5E62"
+footer-link-col: "#B8325E"
+footer-hover-col: "#E24E7A"
 
 # Alternatively, the navbar, footer, and page background can be set to an image
 # instead of colour
@@ -123,11 +127,11 @@ footer-hover-col: "#0085A1"
 #page-img: "/assets/img/bgimage.png"
 
 # Suggest a colour for mobile browsers to use as the browser's theme. This is only supported by a few mobile browsers.
-#mobile-theme-col: "#0085A1"
+mobile-theme-col: "#F07D1A"
 
 # For any extra visual customization, you can include additional CSS files in every page on your site. List any custom CSS files here
-#site-css:
-#  - "/assets/css/custom-styles.css"
+site-css:
+  - "/assets/css/custom.css"
 
 # If you have common JavaScript files that should be included in every page, list them here
 #site-js:
@@ -252,6 +256,7 @@ exclude:
   - README.md
   - screenshot.png
   - docs/
+  - COMMENT-ECRIRE-UN-BILLET.md
 
 plugins:
   - jekyll-paginate

@@ -1,0 +1,62 @@
+---
+layout: base
+---
+{% comment %} Page d'accueil. Les textes se modifient dans index.html (en-tête entre les ---). {% endcomment %}
+<header class="home-hero">
+  <div class="container-md">
+    <div class="row"><div class="col-xl-8 offset-xl-2 col-lg-10 offset-lg-1">
+      <h1 class="home-name"><span class="first">{{ page.first-name }}</span> <span class="last">{{ page.last-name }}</span></h1>
+      <div class="home-rule"></div>
+      <p class="home-tagline">{{ page.tagline }}</p>
+      <p class="home-affil">{{ page.affiliation }}</p>
+      <div class="home-bio">{{ content }}</div>
+      <p class="home-actions">
+        <a class="btn btn-primary" href="{{ '/vision' | relative_url }}">Research vision</a>
+        <a class="btn home-btn-ghost" href="{{ '/publications' | relative_url }}">Publications</a>
+        <a class="btn home-btn-ghost" href="{{ site.cv-pdf | relative_url }}">Download CV</a>
+      </p>
+    </div></div>
+  </div>
+</header>
+
+<div class="container-md" role="main">
+  <div class="row"><div class="col-xl-8 offset-xl-2 col-lg-10 offset-lg-1">
+
+    {% if site.data.vision.axes %}
+    <h2>Research axes</h2>
+    <div class="home-axes">
+      {% for a in site.data.vision.axes %}
+      <a class="home-axis axis-{{ forloop.index }}" href="{{ '/vision/' | relative_url }}#axis-{{ forloop.index }}">
+        <span class="home-axis-title">{{ a.title }}</span>
+        <span class="home-axis-text">{{ a.text | truncatewords: 18 }}</span>
+      </a>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    <div class="home-cols">
+      <section>
+        <h2>Latest news</h2>
+        {% for post in site.posts limit: 3 %}
+        <a class="home-news" href="{{ post.url | relative_url }}">
+          <span class="home-date">{{ post.date | date: "%b %Y" }}</span>
+          <span class="home-news-title">{{ post.title }}</span>
+        </a>
+        {% endfor %}
+        <a class="home-more" href="{{ '/blog' | relative_url }}">All posts</a>
+      </section>
+      <section>
+        <h2>Selected publications</h2>
+        {% assign pubs = site.data.publications | where: "type", "journal" | sort: "year" | reverse %}
+        {% for p in pubs limit: 3 %}
+        <a class="home-pub" href="{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}{{ p.link }}{% endif %}">
+          <span class="home-date">{{ p.year }} · {{ p.venue | split: "," | first }}</span>
+          <span class="home-news-title">{{ p.title }}</span>
+        </a>
+        {% endfor %}
+        <a class="home-more" href="{{ '/publications' | relative_url }}">All publications</a>
+      </section>
+    </div>
+
+  </div></div>
+</div>

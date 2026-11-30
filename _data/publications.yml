@@ -1,0 +1,235 @@
+# FICHIER GÉNÉRÉ AUTOMATIQUEMENT depuis le CV Overleaf : ne pas modifier ici,
+# modifie plutôt le CV dans Overleaf.
+[
+  {
+    "key": "Hoxha2026ValueShaping",
+    "type": "preprint",
+    "authors": "Hoxha, I., Asseo-Milford, A., & Palminteri, S.",
+    "year": 2026,
+    "title": "The blessing and curse of Value-Shaping imitation",
+    "venue": "Preprint, under review at PLOS Computational Biology",
+    "doi": "10.31234/osf.io/u89vr_v1",
+    "code": "https://github.com/hrl-team/Hoxha_Imitation"
+  },
+  {
+    "key": "HOXHA2026109486",
+    "type": "journal",
+    "authors": "Hoxha, I., Chevallier, S., Delorme, A., & Amorim, M.-A.",
+    "year": 2026,
+    "title": "Modality-specific predictive templates in pre-stimulus EEG activity",
+    "venue": "Neuropsychologia, 229, 109486",
+    "doi": "10.1016/j.neuropsychologia.2026.109486",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0028393226001326",
+    "code": "https://github.com/IsabHox/AnticipatoryModality",
+    "data": "https://zenodo.org/records/19595833"
+  },
+  {
+    "key": "Hoxha2025PNAS",
+    "type": "journal",
+    "authors": "Hoxha, I., Sperber, L., & Palminteri, S.",
+    "year": 2025,
+    "title": "Evolving choice hysteresis in reinforcement learning: Comparing the adaptive value of positivity bias and gradual perseveration",
+    "venue": "Proceedings of the National Academy of Sciences, 122, e2422144122",
+    "link": "https://www.pnas.org/doi/10.1073/pnas.2422144122",
+    "code": "https://github.com/hrl-team/OptimismPerseveration"
+  },
+  {
+    "key": "Hoxha2023SciRep",
+    "type": "journal",
+    "authors": "Hoxha, I., Chevallier, S., Ciarchi, M., Glasauer, S., Delorme, A., & Amorim, M.-A.",
+    "year": 2023,
+    "title": "Accounting for endogenous effects in decision-making with a non-linear diffusion decision model",
+    "venue": "Scientific Reports, 13, 6323",
+    "link": "https://www.nature.com/articles/s41598-023-32841-9",
+    "code": "https://github.com/IsabHox/nl-DDM"
+  },
+  {
+    "key": "corsi_ensemble_2021",
+    "type": "conference",
+    "authors": "Corsi, M.-C., Chevallier, S., Barthélemy, Q., Hoxha, I., & Yger, F.",
+    "year": 2021,
+    "title": "Ensemble learning based on functional connectivity and Riemannian geometry for robust workload estimation",
+    "venue": "Neuroergonomics conference 2021, Virtual event, Germany",
+    "link": "https://hal.inria.fr/hal-03359257"
+  },
+  {
+    "key": "Hoxha2023CCNKids",
+    "type": "conference",
+    "authors": "Hoxha, I., Mudrik, N., Urai, A. E., Kienigiel, D., Forest, J., Abdelhack, M., Peters, M., Halper, N., Zhang, R.-Y., Lu, X., & Butler, J. S.",
+    "year": 2023,
+    "title": "Opening Computational Neuroscience to a Wider Audience: Virtual Escape Room for Kids",
+    "venue": "Conference on Cognitive Computational Neuroscience",
+    "pdf": "https://discovery.ucl.ac.uk/id/eprint/10216064/1/0000078.pdf"
+  },
+  {
+    "key": "Hoxha2021JCN",
+    "type": "conference",
+    "authors": "Hoxha, I., Ciarchi, M., Chevallier, S., Delorme, A., & Amorim, M.-A.",
+    "year": 2021,
+    "title": "A non-linear evidence accumulation model that accounts for single-trial dynamics",
+    "venue": "Journal of Computational Neuroscience, 49, S29–S30",
+    "link": "https://pure.mpg.de/view/item_3627052"
+  },
+  {
+    "key": "Hoxha2025NVP",
+    "type": "abstract",
+    "authors": "Hoxha, I., & Urai, A. E.",
+    "year": 2025,
+    "title": "Uncovering the Structure of Trial-to-Trial Variability in Perceptual Decision-Making using Disentangled Recurrent Neural Networks",
+    "venue": "20th NVP Winter Conference, Oral presentation",
+    "pdf": "https://www.societyforbrainandcognition.nl/wp-content/uploads/2025/12/NVP-25-Abstracts.pdf#page=47"
+  },
+  {
+    "key": "Hoxha2025CCNPoster1",
+    "type": "abstract",
+    "authors": "Hoxha, I., & Urai, A. E.",
+    "year": 2025,
+    "title": "Uncovering the Structure of Trial-to-Trial Variability in Perceptual Decision-Making Using Disentangled Recurrent Neural Networks",
+    "venue": "Conference on Cognitive Computational Neuroscience, Poster",
+    "pdf": "https://2025.ccneuro.org/abstract_pdf/Hoxha_2025_Uncovering_Structure_Trial-to-Trial_Variability_Perceptual_Decision-Making.pdf"
+  },
+  {
+    "key": "Hoxha2025CCNPoster2",
+    "type": "abstract",
+    "authors": "Hoxha, I., & Palminteri, S.",
+    "year": 2025,
+    "title": "Introducing the CORTEX database: COntext-dependent Reinforcement learning and Transfer Experiments",
+    "venue": "Conference on Cognitive Computational Neuroscience, Poster",
+    "pdf": "https://2025.ccneuro.org/abstract_pdf/Hoxha_2025_Introducing_CORTEX_Database_COntext-dependent_Reinforcement_learning.pdf"
+  },
+  {
+    "key": "Hoxha2024Neuroeconomics",
+    "type": "abstract",
+    "authors": "Hoxha, I., & Palminteri, S.",
+    "year": 2024,
+    "title": "The blessing and curse of value-shaping imitation",
+    "venue": "Society for Neuroeconomics, Poster",
+    "pdf": "https://neuroeconomics.org/wp-content/uploads/2024/09/SNE2024_Abstract-ProceedingsV2.pdf#page=59"
+  },
+  {
+    "key": "Hoxha2022Bernstein",
+    "type": "abstract",
+    "authors": "Hoxha, I., Bäker, C., Chevallier, S., Glasauer, S., & Amorim, M.",
+    "year": 2022,
+    "title": "Generating stimulus anticipation from stimulus and prediction history",
+    "venue": "Bernstein Conference, Poster",
+    "link": "https://abstracts.g-node.org/abstracts/a0973fe2-2c68-4155-8a94-da8c7e6498fb"
+  },
+  {
+    "key": "Hoxha2022FENS",
+    "type": "abstract",
+    "authors": "Hoxha, I., Boirac, A. F., Orellana, G., Klaver, L., Coutinho, J., & Solari, F.",
+    "year": 2022,
+    "title": "Four grid cell modules can code for a precise location at a low error",
+    "venue": "FENS Forum, Poster",
+    "link": "https://univ-orleans.hal.science/hal-03727121/"
+  },
+  {
+    "key": "Hoxha2021Neuroergonomics",
+    "type": "abstract",
+    "authors": "Hoxha, I., Chevallier, S., Delorme, A., Boutin, A., & Amorim, M. A.",
+    "year": 2021,
+    "title": "Decodable anticipation from prestimulus activity",
+    "venue": "Neuroergonomics Conference, Poster",
+    "pdf": "https://universite-paris-saclay.hal.science/hal-03446751/file/NEC2021-Submission-IsabHox-2.pdf"
+  },
+  {
+    "key": "Hoxha2020FENS",
+    "type": "abstract",
+    "authors": "Hoxha, I., Del Duca, F., Ehrlich, S. K., Bergner, F., Berberich, N., & Cheng, G.",
+    "year": 2020,
+    "title": "Improving user comfort in auditory-steady-state-response brain-computer interface by using a co-adaptive stimulus",
+    "venue": "FENS Forum, Poster",
+    "pdf": "https://mediatum.ub.tum.de/doc/1544568/document.pdf"
+  },
+  {
+    "key": "Hoxha2023Thesis",
+    "type": "thesis",
+    "authors": "Hoxha, I.",
+    "year": 2023,
+    "title": "Mécanismes neurocognitifs de l'anticipation perceptive dans la prise de décision",
+    "venue": "Université Paris-Saclay"
+  },
+  {
+    "key": "binz2026posttrainingmakeslargelanguage",
+    "type": "preprint",
+    "authors": "Binz, M., Akata, E., …, Hoxha, I., …, Schulz, E.",
+    "year": 2026,
+    "title": "Post-training makes large language models less human-like",
+    "venue": "arXiv:2605.07632",
+    "link": "https://arxiv.org/abs/2605.07632",
+    "data": "https://github.com/marcelbinz/Psych-201"
+  },
+  {
+    "key": "IFRReplication",
+    "type": "inprep",
+    "authors": "Institute for Replication",
+    "year": 2026,
+    "title": "Mass Reproducibility in Psychological Science",
+    "venue": "In preparation / internal review"
+  },
+  {
+    "key": "DeepMindRNNS",
+    "type": "software",
+    "authors": "Google DeepMind",
+    "year": 2026,
+    "title": "disentangled_rnns",
+    "link": "https://github.com/google-deepmind/disentangled_rnns"
+  },
+  {
+    "key": "HoxhaOptimismRepo",
+    "type": "software",
+    "authors": "Hoxha, I., et al.",
+    "year": 2025,
+    "title": "OptimismPerseveration",
+    "link": "https://github.com/hrl-team/OptimismPerseveration"
+  },
+  {
+    "key": "HoxhaNlDDMRepo",
+    "type": "software",
+    "authors": "Hoxha, I., et al.",
+    "year": 2022,
+    "title": "nl-DDM",
+    "link": "https://github.com/IsabHox/nl-DDM"
+  },
+  {
+    "key": "HoxhaImitationRepo",
+    "type": "software",
+    "authors": "Hoxha, I., et al.",
+    "year": 2026,
+    "title": "Hoxha_Imitation",
+    "link": "https://github.com/hrl-team/Hoxha_Imitation"
+  },
+  {
+    "key": "HoxhaAnticipatoryRepo",
+    "type": "software",
+    "authors": "Hoxha, I., et al.",
+    "year": 2026,
+    "title": "AnticipatoryModality",
+    "link": "https://github.com/IsabHox/AnticipatoryModality"
+  },
+  {
+    "key": "Hoxha2026Dataset",
+    "type": "dataset",
+    "authors": "Hoxha, I., Amorim, M.-A., et al.",
+    "year": 2026,
+    "title": "Modality-specific predictive templates in pre-stimulus EEG activity",
+    "link": "https://zenodo.org/records/19595833"
+  },
+  {
+    "key": "BinzPsych201",
+    "type": "dataset",
+    "authors": "Binz, M., et al.",
+    "year": 2026,
+    "title": "Psych-201",
+    "link": "https://github.com/marcelbinz/Psych-201"
+  },
+  {
+    "key": "ChevallierHackathon",
+    "type": "software",
+    "authors": "Chevallier, S., et al.",
+    "year": 2026,
+    "title": "passive-bcchy-hackathon",
+    "link": "https://github.com/sylvchev/passive-bcchy-hackathon"
+  }
+]

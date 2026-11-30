@@ -2,8 +2,6 @@
 layout: post
 title: Meet me at the FENS Forum 2022
 subtitle: In Paris, July 8th-13th
-gh-repo: daattali/beautiful-jekyll
-gh-badge: [star, fork, follow]
 tags: [conference, meet me, FENS, neuroscience, poster]
 cover-img: /assets/img/Join-me-at-FENS-2022-1200x630-Twitter-FB.png
 thumbnail-img: /assets/img/Join-me-at-FENS-2022-1200x630-Twitter-FB.png

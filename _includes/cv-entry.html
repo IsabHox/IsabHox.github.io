@@ -1,0 +1,12 @@
+{% assign e = include.e %}
+<div class="cv-entry">
+  <div class="cv-when">{{ e.when }}</div>
+  <div class="cv-what">
+    <div class="cv-head">
+      <span class="cv-title">{{ e.title }}</span>{% if e.org %}<span class="cv-org">, {{ e.org }}</span>{% endif %}{% if e.place %}<span class="cv-place">, {{ e.place }}</span>{% endif %}
+      {% if e.side %}<span class="cv-side">{{ e.side }}</span>{% endif %}
+    </div>
+    {% if e.desc %}<div class="cv-desc">{{ e.desc }}</div>{% endif %}
+    {% if e.items %}<ul class="cv-items">{% for it in e.items %}<li>{{ it }}</li>{% endfor %}</ul>{% endif %}
+  </div>
+</div>

@@ -1,0 +1,210 @@
+/* Identité visuelle : orange + rose vif, inspirée du CV moderncv.
+   Les couleurs de base (menu, liens, pied de page) sont dans _config.yml. */
+@import url("https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap");
+
+:root {
+  --orange: #F07D1A;
+  --rose: #E24E7A;
+  --lien: #B8325E;
+  --encre: #2A1F24;
+  --fond-doux: #FDEEF2;
+  --etiquette: #FCDDE6;
+}
+
+/* Une seule police, comme le CV */
+body, h1, h2, h3, h4, h5, h6, .navbar-custom, .post-preview, .blog-post,
+.intro-header, footer, .btn, .pager, .post-meta, blockquote {
+  font-family: "Fira Sans", "Helvetica Neue", Arial, sans-serif;
+}
+body { font-weight: 300; color: var(--encre); }
+b, strong { font-weight: 500; }
+
+/* Menu : pas de barre colorée dessous, seulement un filet fin */
+.navbar-custom { border-bottom: 0; }
+.navbar-custom .nav-link { font-weight: 400; text-transform: none; letter-spacing: 0; }
+
+/* En-tête des pages, à la manière du CV : titre léger, filet gris, sous-titre en italique */
+/* Dégradé continu : du haut du menu jusqu'au début du contenu, sans espace blanc */
+.intro-header.no-img {
+  margin-top: 0;
+  padding: 5rem 0 2rem;
+  background: linear-gradient(180deg, #FFF4F7 0%, #FFF4F7 35%, #FFFFFF 100%);
+}
+@media (min-width: 1200px) {
+  .intro-header.no-img { margin-top: 0; padding-top: 8.125rem; }
+}
+.intro-header .page-heading h1,
+.intro-header .post-heading h1 { font-weight: 300; letter-spacing: -0.02em; color: var(--encre); }
+.intro-header hr.small { border-top: 1px solid #BBBBBB; max-width: 120px; }
+.intro-header .page-subheading,
+.intro-header .post-subheading { font-style: italic; font-weight: 300; color: #777777; }
+
+/* Titres de section avec la barre orange du CV */
+[role="main"] h2:not(.post-title) {
+  display: flex; align-items: center; gap: 0.6em;
+  color: var(--orange); font-weight: 400; font-size: 1.6rem; margin-top: 1.6em;
+}
+[role="main"] h2:not(.post-title)::before {
+  content: ""; flex: none; width: 3.5rem; height: 6px; background: var(--orange);
+}
+[role="main"] h3 { color: var(--encre); font-weight: 500; }
+
+/* Liste des billets */
+.post-preview .post-title { font-weight: 500; color: var(--encre); letter-spacing: -0.01em; }
+.post-preview .post-subtitle { font-weight: 300; color: #6B5E62; }
+.post-preview .post-meta, .post-heading .post-meta {
+  font-family: "Fira Sans", "Helvetica Neue", Arial, sans-serif; font-size: 0.95rem; color: #6B5E62; font-style: normal; font-weight: 400;
+}
+.post-preview { border-bottom: 1px solid #EBE6E4; }
+.post-preview a:hover .post-title { color: var(--lien); }
+.blog-tags a, .post-preview .blog-tags a {
+  background: var(--etiquette); color: var(--lien); border-radius: 99px;
+  padding: 2px 10px; font-size: 0.85rem; text-decoration: none; border: 0;
+}
+
+/* Boutons */
+.btn-primary, .pager .page-item a, .pagination .page-link {
+  background: var(--lien); border-color: var(--lien); color: #FFFFFF; font-weight: 500; border-radius: 8px;
+}
+.btn-primary:hover, .pager .page-item a:hover { background: var(--rose); border-color: var(--rose); }
+
+/* Citations */
+blockquote, .blog-post blockquote { border-left: 3px solid var(--rose); font-style: normal; color: #555555; }
+
+/* Page CV : mise en page à la manière de moderncv (dates à gauche, contenu à droite) */
+.cv-toc { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1.5rem; }
+.cv-toc a { font-size: 0.85rem; font-weight: 400; padding: 3px 11px; border-radius: 99px; background: var(--fond-doux); color: var(--encre); text-decoration: none; }
+.cv-toc a:hover { background: var(--etiquette); color: var(--lien); }
+.cv-toc .cv-pdf-link { background: var(--lien); color: #FFFFFF; }
+.cv-toc .cv-pdf-link:hover { background: var(--rose); color: #FFFFFF; }
+.cv-section { scroll-margin-top: 80px; }
+.cv-sub { color: var(--orange) !important; font-weight: 400 !important; font-size: 1.1rem; margin: 1.2rem 0 0.4rem 7.5rem; }
+.cv-entry { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); column-gap: 1rem; margin: 0 0 0.9rem; }
+.cv-when { text-align: right; color: #6B5E62; font-size: 0.92rem; padding-top: 0.12rem; white-space: nowrap; }
+.cv-head { display: block; }
+.cv-title { font-weight: 500; }
+.cv-org { font-style: italic; }
+.cv-side { float: right; padding-left: 1rem; color: var(--lien); font-weight: 400; font-size: 0.92rem; white-space: nowrap; }
+.cv-desc { font-size: 0.95rem; color: #4A3F43; }
+.cv-text { max-width: 44rem; }
+.cv-pub a { margin-left: 0.3rem; }
+[role="main"] ul.cv-items { list-style: disc; padding-left: 1.1rem; margin: 0.2rem 0 0; font-size: 0.95rem; }
+[role="main"] ul.cv-items li::marker { color: var(--rose); }
+.cv-more { margin-left: 7.5rem; font-weight: 500; }
+@media (max-width: 600px) {
+  .cv-entry { grid-template-columns: 1fr; }
+  .cv-when { text-align: left; font-size: 0.85rem; }
+  .cv-sub, .cv-more { margin-left: 0; }
+  .cv-side { float: none; display: block; padding-left: 0; }
+}
+
+/* Publications */
+.pub { border-left: 3px solid transparent; padding: 0.25rem 0 0.25rem 0.9rem; margin: 0 0 1rem; transition: border-color .15s ease, background-color .15s ease; }
+.pub:hover { border-left-color: var(--rose); background: #FFF8FA; }
+.pub-title { font-weight: 500; }
+.pub em { color: #6B5E62; }
+.pub a { margin-left: 0.4rem; font-weight: 400; }
+.pub-badge { background: var(--etiquette); color: var(--lien); border-radius: 99px; padding: 1px 8px; font-size: 0.8rem; margin-left: 0.4rem; }
+
+/* Équipe */
+.team { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; margin-top: 1rem; }
+.member { display: flex; gap: 1rem; align-items: flex-start; background: var(--fond-doux); border-radius: 12px; padding: 1rem; }
+.member img { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; flex: none; }
+.member h3 { margin: 0 0 0.2rem; font-size: 1.15rem; }
+.member p { margin: 0 0 0.4rem; font-size: 0.95rem; }
+.member-role { color: #6B5E62; }
+.member-links a { margin-right: 0.7rem; font-weight: 400; }
+
+/* Blog : vignettes et langue du billet */
+.post-preview.has-thumb { display: grid; grid-template-columns: minmax(0, 1fr) 140px; column-gap: 1.2rem; }
+.post-preview.has-thumb > * { grid-column: 1; }
+.post-preview.has-thumb > .post-thumb { grid-column: 2; grid-row: 1 / span 5; }
+.post-thumb img { width: 140px; height: 140px; object-fit: cover; border-radius: 10px; }
+@media (max-width: 600px) {
+  .post-preview.has-thumb { grid-template-columns: 1fr; }
+  .post-preview.has-thumb > .post-thumb { grid-column: 1; grid-row: auto; }
+  .post-thumb img { width: 100%; height: 180px; }
+}
+.post-lang { background: var(--etiquette); color: var(--lien); border-radius: 99px; padding: 0 7px; font-size: 0.75rem; margin-left: 0.4rem; }
+
+/* Puces en forme de petit cerveau (listes à puces seulement, pas les listes numérotées) */
+[role="main"] ul:not([class]) { list-style: none; padding-left: 1.7em; }
+[role="main"] ul:not([class]) > li { position: relative; margin: 0.3em 0; }
+[role="main"] ul:not([class]) > li::before {
+  content: ""; position: absolute; left: -1.6em; top: 0.2em; width: 1.15em; height: 1.15em;
+  background: url("../img/brain-bullet.svg") no-repeat center / contain;
+}
+/* Sous-listes : puces classiques (cercles roses), pas de cerveau */
+[role="main"] ul:not([class]) ul { list-style: circle; padding-left: 1.3em; }
+[role="main"] ul:not([class]) ul > li::before { content: none; }
+[role="main"] ul:not([class]) ul > li::marker { color: var(--rose); }
+
+/* Page Research vision : une question centrale reliée à trois axes */
+.vision { --c1: var(--orange); --c2: var(--rose); --c3: var(--lien); margin: 1rem 0 2rem; }
+.vision-hub { position: relative; text-align: center; max-width: 36rem; margin: 0 auto; padding: 1.6rem 1.6rem 1.4rem; background: var(--fond-doux); border-radius: 18px; }
+.vision-brain { width: 56px; height: 56px; display: block; margin: 0 auto 0.6rem; }
+.vision-question { font-size: 1.45rem; line-height: 1.25; font-weight: 400; margin: 0 0 0.6rem; letter-spacing: -0.01em; }
+.vision-intro { margin: 0; color: #6B5E62; font-size: 1rem; }
+.vision-axes { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; padding-top: 3rem; }
+/* connecteurs : un tronc depuis la question, une barre horizontale, une branche par axe */
+.vision-axes::before { content: ""; position: absolute; top: 0; left: 50%; width: 2px; height: 1.5rem; background: #E7C9D2; }
+.vision-axes::after { content: ""; position: absolute; top: 1.5rem; left: calc((100% - 2.4rem) / 6); right: calc((100% - 2.4rem) / 6); height: 2px; background: #E7C9D2; }
+.vision-axis { position: relative; background: #FFFFFF; border: 1px solid #F1E3E7; border-top: 6px solid var(--c); border-radius: 12px; padding: 1.1rem 1.1rem 0.9rem; }
+.vision-axis::before { content: ""; position: absolute; top: calc(-1.5rem - 6px); left: 50%; width: 2px; height: 1.5rem; background: #E7C9D2; }
+.axis-1 { --c: var(--c1); } .axis-2 { --c: var(--c2); } .axis-3 { --c: var(--c3); }
+.vision-axis h3 { color: var(--c); font-size: 1.2rem; font-weight: 500; margin: 0 0 0.5rem; }
+.vision-axis p { font-size: 0.98rem; margin: 0 0 0.7rem; }
+.vision-kw { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0; }
+.vision-kw span { background: var(--etiquette); color: var(--lien); border-radius: 99px; padding: 1px 9px; font-size: 0.8rem; }
+@media (max-width: 760px) {
+  .vision-axes { grid-template-columns: 1fr; padding: 1.5rem 0 0 1.4rem; }
+  .vision-axes::before { left: 0.4rem; height: calc(100% - 2rem); top: 0; }
+  .vision-axes::after { display: none; }
+  .vision-axis::before { top: 1.4rem; left: -1rem; width: 1rem; height: 2px; }
+  .vision-axes::before { height: auto; bottom: 0; }
+  .vision-axis.axis-3::after { content: ""; position: absolute; left: calc(-1rem - 3px); top: calc(1.4rem + 2px); bottom: -1px; width: 6px; background: #FFFFFF; }
+}
+
+/* Vision : axes cliquables et panneau de détails */
+.vision-axis { cursor: pointer; display: flex; flex-direction: column; transition: box-shadow .15s ease, transform .15s ease; }
+.vision-axis:hover { box-shadow: 0 6px 18px rgba(226, 78, 122, 0.14); transform: translateY(-2px); }
+.vision-axis.is-open { box-shadow: 0 0 0 2px var(--c); }
+.vision-more { margin-top: auto; align-self: flex-start; background: none; border: 0; padding: 0.6rem 0 0; color: var(--c); font: inherit; font-weight: 500; font-size: 0.95rem; cursor: pointer; }
+.vision-more::after { content: " ↓"; }
+.vision-more[aria-expanded="true"]::after { content: " ↑"; }
+.vision-kw { margin-bottom: 0.2rem; }
+.vision-detail { margin-top: 1.2rem; background: #FFFFFF; border: 1px solid #F1E3E7; border-left: 6px solid var(--c); border-radius: 12px; padding: 1.2rem 1.4rem; }
+.vision-detail h3 { color: var(--c); margin-top: 0; font-size: 1.25rem; }
+.vision-close { background: none; border: 1px solid #E7C9D2; border-radius: 8px; padding: 0.3rem 0.9rem; font: inherit; font-size: 0.9rem; color: #6B5E62; cursor: pointer; }
+.vision-close:hover { border-color: var(--c); color: var(--c); }
+@media (prefers-reduced-motion: reduce) { .vision-axis { transition: none; } .vision-axis:hover { transform: none; } }
+
+/* Page d'accueil : en-tête à la manière du CV */
+.home-hero { padding: 6.5rem 0 2.5rem; background: linear-gradient(180deg, #FFF4F7 0%, #FFF4F7 45%, #FFFFFF 100%); }
+@media (min-width: 1200px) { .home-hero { padding-top: 9rem; } }
+.home-name { font-size: clamp(2.8rem, 7vw, 4.6rem); line-height: 1.02; letter-spacing: -0.02em; margin: 0; }
+.home-name .first { color: #A6A6A6; font-weight: 300; }
+.home-name .last { color: var(--encre); font-weight: 400; }
+.home-rule { height: 1px; background: #BBBBBB; margin: 0.6rem 0 0.8rem; }
+.home-tagline { font-style: italic; font-size: clamp(1.15rem, 2.4vw, 1.45rem); color: #6B5E62; margin: 0; }
+.home-affil { color: #C2620A; font-weight: 400; margin: 0.3rem 0 1.2rem; }
+.home-bio p { font-size: 1.1rem; max-width: 40rem; margin: 0 0 1.2rem; }
+.home-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0; }
+.home-actions .btn { padding: 0.55rem 1.1rem; }
+.home-btn-ghost { border: 1px solid var(--lien); color: var(--lien); background: #FFFFFF; border-radius: 8px; font-weight: 500; }
+.home-btn-ghost:hover { background: var(--etiquette); color: var(--lien); }
+.home-axes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.home-axis { display: block; text-decoration: none !important; background: #FFFFFF; border: 1px solid #F1E3E7; border-top: 5px solid var(--c); border-radius: 12px; padding: 0.9rem 1rem; color: var(--encre) !important; transition: box-shadow .15s ease, transform .15s ease; }
+.home-axis.axis-1 { --c: var(--orange); } .home-axis.axis-2 { --c: var(--rose); } .home-axis.axis-3 { --c: var(--lien); }
+.home-axis:hover { box-shadow: 0 6px 18px rgba(226, 78, 122, 0.14); transform: translateY(-2px); }
+.home-axis-title { display: block; color: var(--c); font-weight: 500; margin-bottom: 0.3rem; }
+.home-axis-text { display: block; font-size: 0.92rem; color: #6B5E62; }
+.home-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+.home-news, .home-pub { display: block; padding: 0.6rem 0; border-bottom: 1px solid #F1E3E7; text-decoration: none !important; color: var(--encre) !important; }
+.home-news:hover .home-news-title, .home-pub:hover .home-news-title { color: var(--lien); }
+.home-date { display: block; font-size: 0.82rem; color: #6B5E62; }
+.home-news-title { display: block; font-weight: 400; line-height: 1.35; }
+.home-more { display: inline-block; margin-top: 0.7rem; font-weight: 500; font-size: 0.95rem; }
+.home-more::after { content: " →"; }
+@media (max-width: 760px) { .home-axes, .home-cols { grid-template-columns: 1fr; } .home-cols { gap: 0.5rem; } }
+@media (prefers-reduced-motion: reduce) { .home-axis { transition: none; } .home-axis:hover { transform: none; } }

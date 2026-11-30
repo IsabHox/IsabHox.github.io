@@ -1,0 +1,8 @@
+# Membres de l'équipe. Pour ajouter quelqu'un, copie un bloc et modifie-le.
+# Champs : name, role, topics, photo (chemin dans assets/img), email, website, github, scholar
+- name: "Isabelle Hoxha"
+  role: "Fyssen postdoctoral fellow, Leiden University (CoCoSys Lab)"
+  topics: "Decision-making, reinforcement learning, recurrent neural networks"
+  photo: "/assets/img/crop_Isa_website.jpeg"
+  email: "isabelle.hoxha@ens.psl.eu"
+  github: "IsabHox"

@@ -1,0 +1,426 @@
+# FICHIER GÉNÉRÉ AUTOMATIQUEMENT depuis le CV Overleaf : ne pas modifier ici,
+# modifie plutôt le CV dans Overleaf.
+{
+  "sections": [
+    {
+      "title": "Summary",
+      "id": "summary",
+      "text": "My work has been guided by a coherent interest in understanding prediction and decision-making across different levels of analysis. During my PhD in Paris-Saclay, I combined experimental approaches (EEG and behavioral measures) with machine learning, and progressively expanded towards more theoretical questions in nonlinear dynamical systems. During my first postdoctoral position at Ecole Normale Supérieure, I shifted to reinforcement learning and simulation-based approaches, focusing on <em>in silico</em> modeling of behavior. My current postdoctoral work in the Netherlands further extends this trajectory toward deep learning methods for animal models (mice), allowing me to bridge data-driven approaches with controlled experimental settings. Across these experiences, I have deliberately explored complementary methodologies (experimental, computational, and theoretical) which converge toward a unified objective: understanding how agents learn, anticipate, and make decisions in uncertain environments."
+    },
+    {
+      "title": "Experience",
+      "id": "experience",
+      "groups": [
+        {
+          "subtitle": "Research",
+          "entries": [
+            {
+              "when": "2025–2027",
+              "title": "Fyssen postdoctoral fellow",
+              "org": "Leiden University",
+              "place": "The Netherlands",
+              "desc": "“Cognition, Computation and Systems” Team (dir. Anne E. Urai)",
+              "items": [
+                "Project 1: Using Disentangled Recurrent Neural Networks to decompose variance in mouse behavior and predict aging effects.",
+                "Project 2: Balance between statistical learning and sensory processing in human perceptual decision-making, using Bayesian inference."
+              ]
+            },
+            {
+              "when": "2023–2024",
+              "title": "Postdoctoral Researcher",
+              "org": "INSERM/Ecole Normale Supérieure",
+              "place": "Paris, France",
+              "desc": "Human Reinforcement Learning team (dir. Stefano Palminteri)",
+              "items": [
+                "Project 1: Normative study of cognitive biases (positivity bias and perseveration)",
+                "Project 2: Normative mechanisms of social imitation",
+                "Project 3: Building a unified framework for reinforcement learning experiments"
+              ]
+            },
+            {
+              "when": "2020–2023",
+              "title": "Doctoral Researcher",
+              "org": "Université Paris-Saclay",
+              "place": "Orsay, France",
+              "desc": "Faculté des Sciences du Sport",
+              "items": [
+                "“Complexité, Innovation, Activités Motrices et Sportives” laboratory (dir. Michel-Ange Amorim, Sylvain Chevallier, Arnaud Delorme)",
+                "Project 1: Modelling perceptual decision-making as a dynamical system",
+                "Project 2: Classification of EEG anticipatory activity using Riemannian geometry"
+              ]
+            },
+            {
+              "when": "2019",
+              "title": "Research assistant (HiWi)",
+              "org": "DZNE/Technical University of Munich",
+              "place": "Germany",
+              "desc": "Human German Center for Neurodegenerative Diseases (dir. Thomas Misgeld, Martina Schifferer)",
+              "items": [
+                "Processing of electron microscopy images",
+                "Mitochondria and myelin segmenting and classification",
+                "Application to neuromyelitis optica and lateral amyotrophic sclerosis."
+              ]
+            }
+          ]
+        },
+        {
+          "subtitle": "Teaching",
+          "entries": [
+            {
+              "when": "2020–2023",
+              "title": "Teaching assistant",
+              "org": "Faculté des Sciences du Sport, Université Paris-Saclay",
+              "place": "Orsay, France",
+              "desc": "Courses taught:",
+              "items": [
+                "Master: Anthropomorphic robotics (54 hours, tutorials and practicals)",
+                "Bachelor: Introduction to brain-computer interfaces (3 hours, lecture)",
+                "Bachelor: Neurophysiology (12 hours, tutorials)",
+                "Bachelor: Biomechanics (124.5 hours, tutorials)"
+              ]
+            },
+            {
+              "when": "2019–2020",
+              "title": "Teaching and research assistant (HiWi)",
+              "org": "Technical University of Munich",
+              "place": "Germany",
+              "desc": "Courses taught:",
+              "items": [
+                "Master: Large-scale modelling and large-scale data analysis (25 hours, tutorials and practicals)",
+                "Master: Fundamentals of neuro-electronics (25 hours, lectures)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Education",
+      "id": "education",
+      "entries": [
+        {
+          "when": "2020–2023",
+          "title": "Doctorate in Psychology",
+          "org": "Faculté des Sciences du Sport, Université Paris-Saclay",
+          "place": "Orsay, France",
+          "desc": "Topic: Neurocognitive mechanisms of perceptual anticipation in decision-making"
+        },
+        {
+          "when": "2018–2020",
+          "title": "Master of Science in Neuroengineering",
+          "org": "Technical University of Munich",
+          "place": "Germany, Pass with honours",
+          "items": [
+            "6-week internship at the Institute for Neuronal Cell Biology/DZNE (dir. Thomas Misgeld) about electron microscopy image processing (later hired as a data scientist)",
+            "8-week internship at the Neuromuscular Diagnostics Lab (dir. David Franklin) on task-dependent switching of feedback controllers",
+            "Project on using auditory stead-state responses for brain-computer interfaces, at the Institute for Cognitive Systems",
+            "Master thesis: “Evolution of functional connectivity across training in motor-imagery BCI tasks”"
+          ]
+        },
+        {
+          "when": "2016–2020",
+          "title": "Electrical engineering",
+          "org": "CentraleSupélec (Supélec)",
+          "place": "Gif-sur-Yvette, France",
+          "desc": "Dual degree at the Technical University of Munich",
+          "items": [
+            "1st year project: Phase amplitude coupling in a neuronal population model. Supervision: Antoine Chaillet",
+            "2nd year project: Developing a reading tool for children with dyslexia. Supervision: Marc-Antoine Weisser"
+          ]
+        },
+        {
+          "when": "2014–2016",
+          "title": "Classe préparatoire MPSI/MP*",
+          "org": "Lycée Pothier",
+          "place": "Orléans, France",
+          "desc": "Integrated CentraleSupélec, cursus Supélec"
+        }
+      ]
+    },
+    {
+      "title": "Other certifications",
+      "id": "other-certifications",
+      "entries": [
+        {
+          "when": "2026–2030",
+          "title": "<em>Qualification Maître de Conférences (section CNU 69)</em>",
+          "desc": "Qualifying certificate for French assistant professor positions in Neuroscience"
+        },
+        {
+          "when": "2025–2029",
+          "title": "<em>Qualification Maître de Conférences (section CNU 61)</em>",
+          "desc": "Qualifying certificate for French assistant professor positions in Signal Processing"
+        }
+      ]
+    },
+    {
+      "title": "Supervision",
+      "id": "supervision",
+      "entries": [
+        {
+          "when": "2022",
+          "title": "Clark Bäker",
+          "org": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+          "desc": "Bachelor project (6 weeks full time) “History effect contributions to anticipation”, supervision 1 day a week. Produced a poster at the Bernstein Conference 2022."
+        },
+        {
+          "when": "2021",
+          "title": "Aya Yaacoub",
+          "org": "CentraleSupélec",
+          "desc": "Master thesis (6 months full time) “Trial history effects in decision-making”, supervision 1 day a week. Successful defence in October 2021."
+        }
+      ]
+    },
+    {
+      "title": "Responsibilities and community service",
+      "id": "responsibilities-and-community-service",
+      "groups": [
+        {
+          "subtitle": "Reviewer activity",
+          "entries": [
+            {
+              "title": "Journals (ad-hoc) <strong>(n=9)</strong>",
+              "desc": "PNAS, Plos Computational Biology, Journal of Neuroscience, Journal of Cognitive Neuroscience, Journal of Experimental Psychology, AI and Society, Neuropsychologia, Communications Psychology, Biological Psychiarty"
+            },
+            {
+              "title": "Conferences <strong>(n=4)</strong>",
+              "desc": "Cognitive Computational Neuroscience (CCN), Neuroergonomics, Bernstein, Computational Neuroscience (CNS*)"
+            }
+          ]
+        },
+        {
+          "subtitle": "Organisation of conferences",
+          "entries": [
+            {
+              "when": "2023–2024",
+              "title": "Organizing the Neuroeconomics seminar series at Ecole Normale Supérieure"
+            },
+            {
+              "when": "2023",
+              "title": "CORTICO day 2023 (French Brain-Computer Interface Society)"
+            },
+            {
+              "when": "2022",
+              "title": "5th Neuromatch Conference"
+            }
+          ]
+        },
+        {
+          "subtitle": "Administrative responsibilities",
+          "entries": [
+            {
+              "when": "2024",
+              "title": "Head of the communications and marketing department at Neuromatch and Climatematch"
+            },
+            {
+              "when": "since 2021",
+              "title": "Member of the communications and marketing department at Neuromatch"
+            },
+            {
+              "when": "2020–2023",
+              "title": "Creation and organization of a Journal Club at the CIAMS laboratory"
+            },
+            {
+              "when": "2020–2023",
+              "title": "Student representative at the Ecole Doctorale SSMMH"
+            },
+            {
+              "when": "2020–2023",
+              "title": "Student representative at the Graduate School SMFH"
+            },
+            {
+              "when": "2018–2020",
+              "title": "Student representative of the MSNE master program"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Science outreach",
+      "id": "science-outreach",
+      "entries": [
+        {
+          "when": "2025",
+          "title": "Presentation at the Show “Fragiles”",
+          "org": "Le Trianon",
+          "place": "Paris, France",
+          "desc": "Organized by the Fondation Antoine Alléno. The importance of anticipation and attention behind the wheel"
+        },
+        {
+          "when": "2023",
+          "title": "Pints of Science",
+          "place": "Paris, France",
+          "desc": "Presentation “Action, réaction, anticipation”. Pint of Science is an annual international festival, where researchers present their work to the general public in bars."
+        },
+        {
+          "when": "2022",
+          "title": "Radio Interview",
+          "org": "in Spanish",
+          "place": "Radio France International, Latin American section",
+          "desc": "Interview about anticipation and my experience in <em>Ma thèse en 180 secondes</em>"
+        },
+        {
+          "when": "2022",
+          "title": "Neuromatch for Kids: how we make decisions"
+        },
+        {
+          "when": "2022",
+          "title": "Ma thèse en 180 secondes",
+          "org": "French equivalent of the “3-minute thesis” competition",
+          "place": "1st Prize of the jury in Paris-Saclay, national finalist"
+        }
+      ]
+    },
+    {
+      "title": "Grants and fellowships",
+      "id": "grants-and-fellowships",
+      "entries": [
+        {
+          "when": "2025–2027",
+          "title": "Fyssen Foundation: Postdoctoral Fellowship (wrote the grant)",
+          "side": "90k€"
+        },
+        {
+          "when": "2026",
+          "title": "International Brain Lab: Mobility grant (lab visit at UCL+DeepMind)",
+          "side": "2200£"
+        },
+        {
+          "when": "2022",
+          "title": "BayFrance starter kit, to recruit Clark Bäker (contributed to writing)",
+          "side": "950€"
+        },
+        {
+          "when": "2021",
+          "title": "Féd. Demenÿ-Vaucanson, to recruit Aya Yaacoub (wrote the grant)",
+          "side": "2k€"
+        },
+        {
+          "when": "2020",
+          "title": "FENS IBRO/PERC Travel grant (wrote the application)",
+          "side": "Cancelled (Covid)"
+        },
+        {
+          "when": "2018–2019",
+          "title": "Erasmus+ study grant",
+          "side": "2k€"
+        }
+      ]
+    },
+    {
+      "title": "Awards and prizes",
+      "id": "awards-and-prizes",
+      "entries": [
+        {
+          "when": "2022",
+          "title": "Fédération Demenÿ-Vaucanson",
+          "side": "Best presentation award (700€)"
+        },
+        {
+          "when": "2021",
+          "title": "Grand Challenge: Passive BCI Hackathon",
+          "side": "3rd place"
+        },
+        {
+          "when": "2021",
+          "title": "3rd Neuroergonomics conference",
+          "side": "Best reviewer award"
+        },
+        {
+          "when": "2021",
+          "title": "EUGLOH Summer School in Neuroscience",
+          "side": "Best PhD talk (200€)"
+        }
+      ]
+    },
+    {
+      "title": "Invited talks, oral presentations and seminars",
+      "id": "invited-talks-oral-presentations-and-seminars",
+      "groups": [
+        {
+          "subtitle": "Invited talks at conferences",
+          "entries": [
+            {
+              "when": "2026",
+              "title": "Mini-congrès LINC, Besançon",
+              "desc": "“Décider avant de savoir: anticipation, apprentissage et variabilité dans la prise de décision humaine”"
+            },
+            {
+              "when": "2023",
+              "title": "Young Researcher Keynote presentation at “Journée CORTICO”"
+            }
+          ]
+        },
+        {
+          "subtitle": "Conference talks",
+          "entries": [
+            {
+              "when": "2025",
+              "title": "Paris Ile-de-France Neuroscience, Theory and Systems",
+              "desc": "“Moments melt into years: how intertrial variability in decision-making evolves with age”"
+            },
+            {
+              "when": "2025",
+              "title": "20th NVP Dutch Society for Brain and Cognition Winter Conference",
+              "desc": "“It’s about time: intertrial variability in aging”"
+            }
+          ]
+        },
+        {
+          "subtitle": "Conference chairing",
+          "entries": [
+            {
+              "when": "2024",
+              "title": "Paris Ile-de-France Neuroscience, Theory and Systems",
+              "desc": "Chair of the “Cognitive Neuroscience” session"
+            }
+          ]
+        },
+        {
+          "subtitle": "Seminars",
+          "entries": [
+            {
+              "when": "2026",
+              "title": "Cortexlab (dir. Kenneth Harris and Matteo Carandini), University College London",
+              "desc": "“Inferring cognitive aging in rodents using Disentangled Recurrent Neural Networks”"
+            },
+            {
+              "when": "2025",
+              "title": "Affective Brain Lab (dir. Tali Sharot), University College London",
+              "desc": "“Why look on the bright side? a tale of positivity and perseveration”"
+            },
+            {
+              "when": "2024",
+              "title": "Lab meeting of the Laboratoire de Neurosciences Cognitives et Computationnelles (LNC², Ecole Normale Supérieure, CNRS, INSERM)",
+              "desc": "“Evolving choice hysteresis in reinforcement learning: comparing the adaptive value of positivity bias and gradual perseveration”"
+            },
+            {
+              "when": "2024",
+              "title": "Human and Machine Cognition Lab (dir. Charley Wu), Max Plank Institute Tubingen (now at TU Darmstadt)",
+              "desc": "“The adaptive value of positivity and perseveration”"
+            }
+          ]
+        },
+        {
+          "subtitle": "Laboratory visits",
+          "entries": [
+            {
+              "when": "Feb. 2026",
+              "title": "Visit DeepMind, London, UK (3 weeks)"
+            },
+            {
+              "when": "May 2022",
+              "title": "Visit of the Joint Research Center (JRC) of the European Commission, Ispra, Italy (3 days)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Publications",
+      "id": "publications",
+      "publications": true
+    }
+  ]
+}

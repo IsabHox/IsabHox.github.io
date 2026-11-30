@@ -2,8 +2,6 @@
 layout: post
 title: A 3-week visit in London
 subtitle: Between UCL and DeepMind
-gh-repo: daattali/beautiful-jekyll
-gh-badge: [star, fork, follow]
 tags: [visit]
 comments: true
 ---

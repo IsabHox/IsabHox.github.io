@@ -1,0 +1,14 @@
+# Liens en plus pour certaines publications (code, données), indexés par la clé BibTeX
+# de formated_bib.bib dans Overleaf. Ce fichier n'est jamais écrasé : tu peux le modifier ici.
+# Champs possibles : code, data, pdf, link
+HOXHA2026109486:
+  code: https://github.com/IsabHox/AnticipatoryModality
+  data: https://zenodo.org/records/19595833
+Hoxha2025PNAS:
+  code: https://github.com/hrl-team/OptimismPerseveration
+Hoxha2023SciRep:
+  code: https://github.com/IsabHox/nl-DDM
+Hoxha2026ValueShaping:
+  code: https://github.com/hrl-team/Hoxha_Imitation
+binz2026posttrainingmakeslargelanguage:
+  data: https://github.com/marcelbinz/Psych-201

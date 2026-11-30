@@ -2,8 +2,6 @@
 layout: post
 title: I am defending my thesis!
 subtitle: on July 3rd
-gh-repo: daattali/beautiful-jekyll
-gh-badge: [star, fork, follow]
 tags: [PhD,defense,blog]
 comments: true
 ---

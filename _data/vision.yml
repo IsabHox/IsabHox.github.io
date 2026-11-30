@@ -1,0 +1,36 @@
+# Contenu de la page Research vision. Remplace les textes entre guillemets.
+# La page se met à jour toute seule ; pas besoin de toucher à vision.md.
+# « details » est le texte qui s'ouvre quand on clique sur un axe. Il s'écrit en Markdown
+# (paragraphes, **gras**, listes, liens, images). Garde bien l'indentation de deux espaces sous « details: | ».
+
+question: "The central question that ties your research together"
+intro: "One or two sentences that explain why this question matters and how you approach it."
+
+axes:
+  - title: "Research axis 1"
+    text: "Two or three sentences describing this axis: the question, the methods, what you hope to find."
+    keywords: [keyword, keyword, keyword]
+    details: |
+      A longer description of this axis, as long as you like.
+
+      - What question it addresses
+      - Which methods you use
+      - Related papers: [link to a paper](/publications)
+  - title: "Research axis 2"
+    text: "Two or three sentences describing this axis: the question, the methods, what you hope to find."
+    keywords: [keyword, keyword, keyword]
+    details: |
+      A longer description of this axis, as long as you like.
+
+      - What question it addresses
+      - Which methods you use
+      - Related papers: [link to a paper](/publications)
+  - title: "Research axis 3"
+    text: "Two or three sentences describing this axis: the question, the methods, what you hope to find."
+    keywords: [keyword, keyword, keyword]
+    details: |
+      A longer description of this axis, as long as you like.
+
+      - What question it addresses
+      - Which methods you use
+      - Related papers: [link to a paper](/publications)

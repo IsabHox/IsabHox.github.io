@@ -2,8 +2,6 @@
 layout: post
 title: Officially started writing my manuscript !
 subtitle: Well, technically, even before, but...
-gh-repo: daattali/beautiful-jekyll
-gh-badge: [star, fork, follow]
 tags: [PhD, writing, blog]
 cover-img: /assets/img/pexels-donatello-trisolino-1375261.jpg
 thumbnail-img: /assets/img/pexels-donatello-trisolino-1375261.jpg

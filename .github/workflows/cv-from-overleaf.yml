@@ -1,0 +1,82 @@
+# Met à jour la page CV, les publications et le PDF du CV à partir du projet Overleaf.
+#
+# Fonctionnement : Overleaf pousse le CV dans le dépôt GitHub indiqué par CV_REPO.
+# Toutes les heures (ou quand tu cliques sur « Run workflow » dans l'onglet Actions),
+# ce workflow regarde si le CV a changé. Si oui, il compile le PDF, convertit le CV
+# en données pour le site, et publie le tout.
+#
+# Réglages nécessaires (une seule fois) dans Settings → Secrets and variables → Actions :
+#   - variable CV_REPO  : le dépôt créé par Overleaf, ex. IsabHox/cv
+#   - secret CV_REPO_TOKEN : un jeton GitHub en lecture sur ce dépôt (seulement s'il est privé)
+
+name: CV depuis Overleaf
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Reconstruire même si le CV n'a pas changé"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cv-from-overleaf
+  cancel-in-progress: false
+
+jobs:
+  update-cv:
+    runs-on: ubuntu-latest
+    if: ${{ vars.CV_REPO != '' }}
+    steps:
+      - name: Récupérer le site
+        uses: actions/checkout@v4
+
+      - name: Récupérer le CV Overleaf
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.CV_REPO }}
+          token: ${{ secrets.CV_REPO_TOKEN || github.token }}
+          path: cv-source
+
+      - name: Le CV a-t-il changé ?
+        id: check
+        run: |
+          NEW=$(git -C cv-source rev-parse HEAD)
+          OLD=$(cat _data/cv-source-version.txt 2>/dev/null || echo none)
+          echo "new=$NEW" >> "$GITHUB_OUTPUT"
+          if [ "$NEW" = "$OLD" ] && [ "${{ inputs.force }}" != "true" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Le CV n'a pas changé depuis la dernière mise à jour."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Compiler le PDF
+        if: steps.check.outputs.changed == 'true'
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: template.tex
+          working_directory: cv-source
+
+      - name: Convertir le CV pour le site
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          python3 scripts/overleaf_to_site.py cv-source .
+          cp cv-source/template.pdf assets/cv.pdf
+          sed -i 's|^cv-pdf: .*|cv-pdf: "/assets/cv.pdf"|' _config.yml
+          echo "${{ steps.check.outputs.new }}" > _data/cv-source-version.txt
+
+      - name: Publier
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/cv.yml _data/publications.yml _data/cv-source-version.txt assets/cv.pdf _config.yml
+          if git diff --cached --quiet; then echo "Rien à publier."; exit 0; fi
+          git commit -m "Mise à jour du CV depuis Overleaf"
+          git push
