@@ -3,34 +3,63 @@
 # « details » est le texte qui s'ouvre quand on clique sur un axe. Il s'écrit en Markdown
 # (paragraphes, **gras**, listes, liens, images). Garde bien l'indentation de deux espaces sous « details: | ».
 
-question: "The central question that ties your research together"
-intro: "One or two sentences that explain why this question matters and how you approach it."
+question: "Why do individuals respond differently to the same environment, and how does this change across the lifespan?"
+intro: "Identical sensory inputs do not produce identical decisions, neither across individuals nor within the same individual over time. A large share of this variability is structured: recent stimuli, choices and outcomes shape expectations and, in turn, how evidence is weighed. This research program asks which computations generate such history-dependent variability, how they are expressed in neural activity before a stimulus occurs, and whether they provide sensitive markers of cognitive aging."
 
 axes:
-  - title: "Research axis 1"
-    text: "Two or three sentences describing this axis: the question, the methods, what you hope to find."
-    keywords: [keyword, keyword, keyword]
+  - title: "Understanding behavioral sequences"
+    text: "Which computations transform a history of stimuli, choices and outcomes into the next decision? Compact, interpretable recurrent networks are used as model-discovery tools, and their solutions are confronted with established cognitive models."
+    keywords: [reinforcement learning, serial dependence, disentangled RNNs, model discovery]
     details: |
-      A longer description of this axis, as long as you like.
+      **Question.** Sequential effects such as perseveration, serial dependence and asymmetric learning are ubiquitous, yet hand-crafted cognitive models must specify these mechanisms in advance. This makes it difficult to detect unanticipated strategies, or to establish whether individuals differ quantitatively or in the nature of the mechanism they use.
 
-      - What question it addresses
-      - Which methods you use
-      - Related papers: [link to a paper](/publications)
-  - title: "Research axis 2"
-    text: "Two or three sentences describing this axis: the question, the methods, what you hope to find."
-    keywords: [keyword, keyword, keyword]
+      **Approach.** Small recurrent neural networks with an information bottleneck (disentangled RNNs) are fitted directly to choice sequences. Each latent variable is constrained to remain sparse and interpretable, so that the learned update rules can be read out and compared with kernel, reinforcement-learning, drift-diffusion and hidden Markov accounts. Tasks that manipulate perceptual history and reward history independently make it possible to dissociate their contributions.
+
+      **Current evidence.** Choice hysteresis, often treated as a bias, can be adaptive: evolutionary simulations compare the adaptive value of two of its sources, positivity bias and gradual perseveration (Hoxha, Sperber & Palminteri, 2025). Social information can similarly reshape value learning, with both benefits and costs (Hoxha, Asseo-Milford & Palminteri, 2026). Large shared datasets such as CORTEX provide the scale needed to compare candidate mechanisms across tasks and contexts.
+
+      **Open questions.** Do individuals share a common set of sequential computations that differ only in their weighting, or do some rely on qualitatively distinct strategies?
+
+      Related work:
+
+      - Hoxha, Sperber & Palminteri (2025). [Evolving choice hysteresis in reinforcement learning: comparing the adaptive value of positivity bias and gradual perseveration](https://www.pnas.org/doi/10.1073/pnas.2422144122). *PNAS*.
+      - Hoxha, Asseo-Milford & Palminteri (2026). [The blessing and curse of value-shaping imitation](https://doi.org/10.31234/osf.io/u89vr_v1). Preprint.
+      - Binz, …, Hoxha, …, Schulz (2026). [Post-training makes large language models less human-like](https://arxiv.org/abs/2605.07632). arXiv.
+      - Hoxha & Palminteri (2025). [Introducing the CORTEX database: COntext-dependent Reinforcement learning and Transfer Experiments](https://2025.ccneuro.org/abstract_pdf/Hoxha_2025_Introducing_CORTEX_Database_COntext-dependent_Reinforcement_learning.pdf). CCN poster.
+      - Hoxha et al. (2022). [Generating stimulus anticipation from stimulus and prediction history](https://abstracts.g-node.org/abstracts/a0973fe2-2c68-4155-8a94-da8c7e6498fb). Bernstein Conference poster.
+
+  - title: "Anticipatory brain activity"
+    text: "How are expectations implemented in the brain before a stimulus appears? Pre-stimulus M/EEG is decoded on single trials, using behaviorally inferred latent states as a guide."
+    keywords: [EEG, M/EEG, single-trial decoding, anticipation, Riemannian geometry]
     details: |
-      A longer description of this axis, as long as you like.
+      **Question.** Electrophysiology has largely focused on stimulus-locked responses. Activity preceding a stimulus, which reflects the preparation for what is likely to occur, remains comparatively unexplored. It is difficult to measure: its amplitude is small, it is not time-locked to an external event, and probing it directly would evoke the very responses that alter the process under study.
 
-      - What question it addresses
-      - Which methods you use
-      - Related papers: [link to a paper](/publications)
-  - title: "Research axis 3"
-    text: "Two or three sentences describing this axis: the question, the methods, what you hope to find."
-    keywords: [keyword, keyword, keyword]
+      **Approach.** Multivariate single-trial decoding, including methods based on Riemannian geometry of covariance matrices, is applied to the pre-stimulus window. Because ground truth for expectations is not observable, the trial-by-trial latent states inferred from behavior are used as **weak labels** to recover expectation and prediction-error signals from continuous recordings, with models shared across participants and adapted to each individual.
+
+      **Current evidence.** Pre-stimulus EEG carries information about the expected upcoming stimulus that is decodable on single trials (Hoxha et al., 2021), and this anticipatory activity takes the form of modality-specific predictive templates (Hoxha et al., 2026). At the behavioral level, a non-linear diffusion decision model accounts for the influence of such endogenous factors on choices and response times (Hoxha et al., 2023).
+
+      **Open questions.** Which features of the preparatory state predict the subsequent decision, and how do they vary between and within individuals?
+
+      Related work:
+
+      - Hoxha, Chevallier, Delorme & Amorim (2026). [Modality-specific predictive templates in pre-stimulus EEG activity](https://doi.org/10.1016/j.neuropsychologia.2026.109486). *Neuropsychologia*. [Code](https://github.com/IsabHox/AnticipatoryModality) · [Data](https://zenodo.org/records/19595833)
+      - Hoxha, Chevallier, Ciarchi, Glasauer, Delorme & Amorim (2023). [Accounting for endogenous effects in decision-making with a non-linear diffusion decision model](https://www.nature.com/articles/s41598-023-32841-9). *Scientific Reports*. [Code](https://github.com/IsabHox/nl-DDM)
+      - Hoxha, Chevallier, Delorme, Boutin & Amorim (2021). [Decodable anticipation from prestimulus activity](https://universite-paris-saclay.hal.science/hal-03446751/file/NEC2021-Submission-IsabHox-2.pdf). Neuroergonomics Conference poster.
+      - Corsi, Chevallier, Barthélemy, Hoxha & Yger (2021). [Ensemble learning based on functional connectivity and Riemannian geometry for robust workload estimation](https://hal.inria.fr/hal-03359257). Neuroergonomics Conference.
+
+  - title: "Applications to neurocognitive decline"
+    text: "Can computational and neural signatures of variability serve as early, non-invasive markers of cognitive aging? Models are designed to be general across a population and specific to each individual."
+    keywords: [cognitive aging, individual differences, subject embeddings, early markers]
     details: |
-      A longer description of this axis, as long as you like.
+      **Question.** Clinical symptoms of cognitive decline typically emerge after substantial neural changes, and available biomarkers are often invasive, costly or insensitive at early stages. Aging is also accompanied by increased behavioral variability. If this variability is structured, its sources may track individual cognitive trajectories, enabling a shift from group comparisons to **individualized prediction**.
 
-      - What question it addresses
-      - Which methods you use
-      - Related papers: [link to a paper](/publications)
+      **Approach.** Recurrent models with learned subject embeddings capture individual specificities within a single general model while remaining data efficient. Behavioral sequences are combined with single-trial brain activity and demographic information, and age-correlated factors such as motor slowing, fatigue and motivation are addressed as a causal inference problem rather than treated as noise.
+
+      **Current evidence.** In mice performing a perceptual decision task, disentangled recurrent networks reveal structure in trial-to-trial variability (Hoxha & Urai, 2025). Models with subject embeddings, developed in collaboration with Google DeepMind, recover age-related information from behavioral sequences alone, without access to the animal's age, and spontaneously cluster sessions from the same individual.
+
+      **Open questions.** Which components of decision variability change earliest with age, and do they generalize from rodents to humans?
+
+      Related work:
+
+      - Hoxha & Urai (2025). [Uncovering the structure of trial-to-trial variability in perceptual decision-making using disentangled recurrent neural networks](https://2025.ccneuro.org/abstract_pdf/Hoxha_2025_Uncovering_Structure_Trial-to-Trial_Variability_Perceptual_Decision-Making.pdf). CCN poster; [NVP Winter Conference talk](https://www.societyforbrainandcognition.nl/wp-content/uploads/2025/12/NVP-25-Abstracts.pdf#page=47).
+      - Google DeepMind (2026). [disentangled_rnns](https://github.com/google-deepmind/disentangled_rnns), open-source software I contribute to.
+
