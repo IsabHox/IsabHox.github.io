@@ -8,6 +8,11 @@
 # Réglages nécessaires (une seule fois) dans Settings → Secrets and variables → Actions :
 #   - variable CV_REPO  : le dépôt créé par Overleaf, ex. IsabHox/cv
 #   - secret CV_REPO_TOKEN : un jeton GitHub en lecture sur ce dépôt (seulement s'il est privé)
+#
+# Sécurité : le workflow ne pousse JAMAIS sur master. Il dépose la mise à jour sur la branche
+# « cv-update » et ouvre une pull request, que tu relis et fusionnes toi-même.
+# Il faut cocher une fois : Settings → Actions → General → Workflow permissions →
+# « Allow GitHub Actions to create and approve pull requests ».
 
 name: CV depuis Overleaf
 
@@ -23,6 +28,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 concurrency:
   group: cv-from-overleaf
@@ -71,12 +77,26 @@ jobs:
           sed -i 's|^cv-pdf: .*|cv-pdf: "/assets/cv.pdf"|' _config.yml
           echo "${{ steps.check.outputs.new }}" > _data/cv-source-version.txt
 
-      - name: Publier
+      - name: Proposer la mise à jour (pull request)
         if: steps.check.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add _data/cv.yml _data/publications.yml _data/cv-source-version.txt assets/cv.pdf _config.yml
           if git diff --cached --quiet; then echo "Rien à publier."; exit 0; fi
+          # Garde-fou : uniquement les fichiers du CV.
+          if git diff --cached --name-only | grep -vxE '_data/(cv|publications)\.yml|_data/cv-source-version\.txt|assets/cv\.pdf|_config\.yml'; then
+            echo "Fichiers inattendus, rien n'est proposé."; exit 1
+          fi
+          git switch -c cv-update
           git commit -m "Mise à jour du CV depuis Overleaf"
-          git push
+          git push --force origin cv-update
+          if [ -z "$(gh pr list --head cv-update --state open --json number --jq '.[].number')" ]; then
+            gh pr create --base master --head cv-update \
+              --title "Mise à jour du CV depuis Overleaf" \
+              --body "Mise à jour automatique à partir de la version Overleaf ${{ steps.check.outputs.new }}. Relis les changements puis fusionne pour publier."
+          else
+            echo "Une pull request est déjà ouverte : elle a été mise à jour."
+          fi
