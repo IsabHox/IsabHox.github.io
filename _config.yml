@@ -73,7 +73,7 @@ social-network-links:
 #rss-description: This website is a virtual proof that I'm awesome
 
 # Fichier PDF du CV affiché sur la page CV (remplacé automatiquement plus tard par le pont Overleaf)
-cv-pdf: "/assets/ModernCV___Milan-2.pdf"
+cv-pdf: "/assets/cv.pdf"
 
 # --- General options --- #
 
